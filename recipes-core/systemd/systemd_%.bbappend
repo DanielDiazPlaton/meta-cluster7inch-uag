@@ -2,7 +2,6 @@ FILESEXTRAPATHS:prepend := "${THISDIR}/files:"
 
 SRC_URI += " \
     file://disable-tty1.conf \
-    file://80-can.network \
 "
 
 do_install:append() {

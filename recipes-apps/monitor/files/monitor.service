@@ -1,14 +1,11 @@
 [Unit]
 Description=Monitor Cluster
-After=systemd-networkd.service
-Wants=systemd-networkd.service
+After=multi-user.target
 
 [Service]
 ExecStart=/usr/bin/monitor
 Restart=always
-StandardInput=tty
-StandardOutput=tty
-TTYPath=/dev/tty1
+RestartSec=2
 
 [Install]
 WantedBy=multi-user.target
