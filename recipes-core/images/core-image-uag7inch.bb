@@ -7,6 +7,7 @@ inherit core-image
 IMAGE_INSTALL += " \
     packagegroup-core-boot \
     monitor \
+    cluster-gui \
     libdrm \
     libinput \
     can-utils \

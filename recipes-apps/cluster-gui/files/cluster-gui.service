@@ -1,0 +1,13 @@
+[Unit]
+Description=LVGL Automotive Cluster GUI
+After=multi-user.target
+
+[Service]
+Type=simple
+ExecStartPre=-/bin/sh -c 'echo 0 > /sys/class/graphics/fbcon/cursor_blink'
+ExecStart=/usr/bin/Cluster_GUI
+Restart=always
+RestartSec=2
+
+[Install]
+WantedBy=multi-user.target
